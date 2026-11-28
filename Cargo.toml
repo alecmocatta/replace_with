@@ -13,6 +13,7 @@ homepage = "https://github.com/alecmocatta/replace_with"
 documentation = "https://docs.rs/replace_with"
 readme = "README.md"
 edition = "2018"
+exclude = ["azure-pipelines.yml", ".mergify.yml", ".rustfmt.toml"]
 
 [badges]
 azure-devops = { project = "alecmocatta/replace_with", pipeline = "tests", build = "11" }
